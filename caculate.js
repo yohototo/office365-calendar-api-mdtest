@@ -67,3 +67,13 @@ console.log(`随机数结果（1到100）：${randomInRange(1, 100)}`);
 const numbers = [1, 2, 3, 4, 5];
 console.log(`数组求和结果：${sumArray(numbers)}`);
 console.log(`数组平均值结果：${averageArray(numbers)}`);
+
+console.log(`绝对值结果：${absolute(-15)}`);
+console.log(`阶乘结果：${factorial(5)}`);
+console.log(`最大公约数结果：${gcd(48, 18)}`);
+console.log(`最小公倍数结果：${lcm(12, 15)}`);
+console.log(`随机数结果（1到100）：${randomInRange(1, 100)}`);
+
+const numbers = [1, 2, 3, 4, 5];
+console.log(`数组求和结果：${sumArray(numbers)}`);
+console.log(`数组平均值结果：${averageArray(numbers)}`);
