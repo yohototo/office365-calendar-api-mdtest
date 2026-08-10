@@ -77,3 +77,5 @@ console.log(`随机数结果（1到100）：${randomInRange(1, 100)}`);
 const numbers = [1, 2, 3, 4, 5];
 console.log(`数组求和结果：${sumArray(numbers)}`);
 console.log(`数组平均值结果：${averageArray(numbers)}`);
+
+#114514
